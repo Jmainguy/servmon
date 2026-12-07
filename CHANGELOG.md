@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4](https://github.com/Jmainguy/servmon/compare/v1.0.3...v1.0.4) (2026-12-07)
+
+
+### Bug Fixes
+
+* **deps:** update Go dependencies ([0d89f18](https://github.com/Jmainguy/servmon/commit/0d89f18e57ac70bccf2e7dd250c30501a33256bb))
+
 ## [1.0.3](https://github.com/Jmainguy/servmon/compare/v1.0.2...v1.0.3) (2026-08-25)
 
 

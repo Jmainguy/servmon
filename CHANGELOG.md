@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.5](https://github.com/Jmainguy/servmon/compare/v1.0.4...v1.0.5) (2026-12-07)
+
+
+### Bug Fixes
+
+* **release:** publish multi-platform images without target emulation ([dc19fd0](https://github.com/Jmainguy/servmon/commit/dc19fd01aa6eb44311f85665365fd6796aab8b78))
+
 ## [1.0.4](https://github.com/Jmainguy/servmon/compare/v1.0.3...v1.0.4) (2026-12-07)
 
 

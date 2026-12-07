@@ -18,13 +18,19 @@ dockers:
   -
     use: buildx
     image_templates:
-    - "push.soh.re/servmon:{{ .Tag }}"
-    - "push.soh.re/servmon:latest"
+    - "zot.soh.re/servmon:{{ .Tag }}-amd64"
+    - "zot.soh.re/servmon:latest-amd64"
     extra_files:
     - template.html
     goarch: amd64
     build_flag_templates:
       - "--pull"
+      - "--label=org.opencontainers.image.authors=Jonathan Seth Mainguy <jon@soh.re>"
+      - "--label=org.opencontainers.image.description=A service monitor written in Go"
+      - "--label=org.opencontainers.image.licenses=GPL-2.0-only"
+      - "--label=org.opencontainers.image.title=servmon"
+      - "--label=org.opencontainers.image.url=https://github.com/Jmainguy/servmon"
+      - "--label=org.opencontainers.image.vendor=Jmainguy"
       - "--label=org.opencontainers.image.created={{.Date}}"
       - "--label=org.opencontainers.image.name={{.ProjectName}}"
       - "--label=org.opencontainers.image.revision={{.FullCommit}}"
@@ -41,12 +47,28 @@ dockers:
     goarch: arm64
     build_flag_templates:
       - "--pull"
+      - "--label=org.opencontainers.image.authors=Jonathan Seth Mainguy <jon@soh.re>"
+      - "--label=org.opencontainers.image.description=A service monitor written in Go"
+      - "--label=org.opencontainers.image.licenses=GPL-2.0-only"
+      - "--label=org.opencontainers.image.title=servmon"
+      - "--label=org.opencontainers.image.url=https://github.com/Jmainguy/servmon"
+      - "--label=org.opencontainers.image.vendor=Jmainguy"
       - "--label=org.opencontainers.image.created={{.Date}}"
       - "--label=org.opencontainers.image.name={{.ProjectName}}"
       - "--label=org.opencontainers.image.revision={{.FullCommit}}"
       - "--label=org.opencontainers.image.version={{.Version}}"
       - "--label=org.opencontainers.image.source={{.GitURL}}"
       - "--platform=linux/arm64"
+
+docker_manifests:
+  - name_template: "zot.soh.re/servmon:{{ .Tag }}"
+    image_templates:
+      - "zot.soh.re/servmon:{{ .Tag }}-amd64"
+      - "zot.soh.re/servmon:{{ .Tag }}-arm64"
+  - name_template: "zot.soh.re/servmon:latest"
+    image_templates:
+      - "zot.soh.re/servmon:{{ .Tag }}-amd64"
+      - "zot.soh.re/servmon:{{ .Tag }}-arm64"
 
 archives:
   - name_template: >-

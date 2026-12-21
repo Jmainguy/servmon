@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.6](https://github.com/Jmainguy/servmon/compare/v1.0.5...v1.0.6) (2026-12-21)
+
+
+### Bug Fixes
+
+* **deps:** refresh dependencies and release workflows ([6f4e856](https://github.com/Jmainguy/servmon/commit/6f4e856d45e098537dffc25a4fc93c70c931b89f))
+
 ## [1.0.5](https://github.com/Jmainguy/servmon/compare/v1.0.4...v1.0.5) (2026-12-07)
 
 

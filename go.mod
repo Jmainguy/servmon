@@ -3,7 +3,7 @@ module github.com/jmainguy/servmon
 go 1.26.10
 
 require (
-	github.com/gin-gonic/gin v1.12.0
+	github.com/gin-gonic/gin v1.13.0
 	github.com/slack-go/slack v0.36.0
 	gopkg.in/yaml.v3 v3.0.1
 )
